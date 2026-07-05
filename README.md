@@ -1,16 +1,26 @@
-# React + Vite
+# ✈️ TravelVibe - Premium Travel Booking & Trip Planner Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+TravelVibe is a high-fidelity, responsive single-page application (SPA) built using **React** and **Tailwind CSS**. It serves as an internship-level portfolio project demonstrating global state management, dynamic routing, reactive search filtering, and CRUD operations.
 
-Currently, two official plugins are available:
+## 🚀 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dynamic Discovery Dashboard:** An immersive landing hub featuring curated trending destinations globally.
+- **Advanced Packages Filtering Engine:** Real-time multi-criteria filtering based on destination keywords, travel categories (Beaches, Mountains, Cultural), and a budget range slider.
+- **Hotel Reservation System:** Luxury resort grids integrated with live customer reviews, interactive amenity badges, and a fully functional reservation booking modal form.
+- **Custom Itinerary Planner Workspace:** Full in-app CRUD capabilities allowing users to build, list, and delete custom trip plans containing budget, duration, and travel style.
 
-## React Compiler
+## 🛠️ Tech Stack & Architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Core:** React (Functional Components + Hooks)
+- **Styling Pipeline:** Tailwind CSS + PostCSS + Autoprefixer
+- **State Architecture:** React Context API (`TravelContext`) for global database simulation and synchronized state propagation.
+- **Iconography:** Lucide React
 
-## Expanding the ESLint configuration
+## 📦 Installation & Local Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally on your machine:
+
+1. **Clone the Repository:**
+   ```bash
+   git clone [https://github.com/YOUR-USERNAME/travel-vibe-platform.git](https://github.com/YOUR-USERNAME/travel-vibe-platform.git)
+   cd travel-vibe-platform
